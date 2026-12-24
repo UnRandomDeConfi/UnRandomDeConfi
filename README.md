@@ -1,3 +1,1 @@
-<img src="img/alhambra.gif" width="100%" alt="La Alhambra en pixel art, vista desde el mirador de San Nicolás, con Sierra Nevada detrás.">
-
-<img src="img/niveles.gif" width="100%" alt="Inventario, todos en nivel Junior: C++, Java, Python, HTML, CSS, JavaScript, Rust y SQLite.">
+<img src="img/perfil-en-marcha.gif" width="100%" alt="Perfil en pixel art, rodeado por un rosal con dos rosas rojas y una azul. De arriba abajo: la Alhambra al atardecer, desde el mirador de San Nicolás. Inventario, todos en nivel Junior: C++, Java, Python, HTML, CSS, JavaScript, Rust y SQLite. Un programa en C++ que se escribe solo (mientras sea verdad, aprender), se compila y no para de contar: aprendiendo 1, 2, 3, 4, 5. Y el Patio de la Acequia del Generalife, con sus surtidores.">

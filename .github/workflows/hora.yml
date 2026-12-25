@@ -1,0 +1,30 @@
+name: Hora de Granada
+
+on:
+  schedule:
+    - cron: "11,31,51 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hora
+
+jobs:
+  hora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Cambiar la hora
+        run: |
+          hora=$(python3 .github/hora.py)
+          if git diff --quiet; then
+            echo "Sigue siendo $hora"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Hora de Granada: $hora"
+          git push

@@ -9,8 +9,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-3-inventario-v3-movil.gif">
-  <img src="img/granada-3-inventario-v3.gif" width="100%" alt="Inventario. Nivel Junior: C++ y HTML. En proceso: Java, Python, CSS, JavaScript, Rust y SQLite.">
+  <source media="(max-width: 900px)" srcset="img/granada-3-inventario-v4-movil.gif">
+  <img src="img/granada-3-inventario-v4.gif" width="100%" alt="Inventario. Nivel Junior: C++ y HTML. En obras: Java, Python, CSS, JavaScript, Rust y SQLite.">
 </picture>
 
 <picture>

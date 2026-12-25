@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-2-about-v4-movil.gif">
-  <img src="img/granada-2-about-v4.gif" width="100%" alt="About me. Edad: adulto joven. Posición: (Soon to be) Computer Engineer. Idiomas nativos: español e inglés. En proceso: francés y noruego. Una bandera partida en diagonal: mitad España, mitad Granada.">
+  <source media="(max-width: 900px)" srcset="img/granada-2-about-v5-movil.gif">
+  <img src="img/granada-2-about-v5.gif" width="100%" alt="About me. Edad: adulto joven. Posición: (Soon to be) Computer Engineer. Idiomas: español e inglés, nativo; francés y noruego, en proceso. Una bandera partida en diagonal: mitad España, mitad Granada.">
 </picture>
 
 <picture>

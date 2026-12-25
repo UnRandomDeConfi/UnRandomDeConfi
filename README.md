@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-2-about-movil.gif">
-  <img src="img/granada-2-about.gif" width="100%" alt="About me. Edad: adulto joven. Posición: (Soon to be) Computer Engineer. Idiomas: español, inglés y francés. La bandera de Granada, blanca con una granada en el centro.">
+  <source media="(max-width: 900px)" srcset="img/granada-2-about-v2-movil.gif">
+  <img src="img/granada-2-about-v2.gif" width="100%" alt="About me. Edad: adulto joven. Posición: (Soon to be) Computer Engineer. Idiomas nativos: español e inglés. En proceso: francés y noruego. Una bandera partida en diagonal: mitad España, mitad Granada.">
 </picture>
 
 <picture>

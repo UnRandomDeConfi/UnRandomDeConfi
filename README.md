@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-2-about-v9-movil.gif">
-  <img src="img/granada-2-about-v9.gif" width="100%" alt="About me. Edad: adulto joven. Profesión: (Soon-to-be) Computer Engineer. Idiomas: español e inglés, nativo; alemán y noruego, en proceso. Una bandera partida en diagonal: mitad España, mitad Granada.">
+  <source media="(max-width: 900px)" srcset="img/granada-2-about-v10-movil.gif">
+  <img src="img/granada-2-about-v10.gif" width="100%" alt="About me. Edad: adulto joven. Profesión: (Soon-to-be) Computer Engineer. Idiomas: español e inglés, nativo; alemán y noruego, en proceso. La bandera de la Región de Granada: blanca, con una granada dorada en el centro.">
 </picture>
 
 <picture>

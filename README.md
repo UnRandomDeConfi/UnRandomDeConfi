@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-1-alhambra-dia-movil.gif">
-  <img src="img/granada-1-alhambra-dia.gif" width="100%" alt="La Alhambra de día en pixel art, desde el mirador de San Nicolás.">
+  <source media="(max-width: 900px)" srcset="img/granada-1-alhambra-noche-movil.gif">
+  <img src="img/granada-1-alhambra-noche.gif" width="100%" alt="La Alhambra iluminada de noche en pixel art, desde el mirador de San Nicolás.">
 </picture>
 
 <picture>
@@ -19,6 +19,6 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 900px)" srcset="img/granada-5-sierra-dia-movil.gif">
-  <img src="img/granada-5-sierra-dia.gif" width="100%" alt="Sierra Nevada en pixel art, con sus cumbres reflejadas en una laguna.">
+  <source media="(max-width: 900px)" srcset="img/granada-5-sierra-noche-movil.gif">
+  <img src="img/granada-5-sierra-noche.gif" width="100%" alt="Sierra Nevada de noche en pixel art, con la luna reflejada en una laguna.">
 </picture>
